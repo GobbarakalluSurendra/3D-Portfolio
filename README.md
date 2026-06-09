@@ -4,7 +4,7 @@ A modern, highly interactive, and cinematic personal portfolio built with React,
 
 **[Live Preview](https://surendrag.netlify.app/)**
 
-![Portfolio Preview](./public/Brillon.png) *(You can replace this preview image path with an actual screenshot of your portfolio)*
+
 
 ## ✨ Features
 
