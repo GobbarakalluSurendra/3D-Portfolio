@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import './About.css';
 
 const ABOUT_TEXT =
-"I'm a Computer Science and Engineering student at RGMCET and an AI Full Stack Web Developer Intern at Brillon AI Technologies. I specialize in building modern, responsive, and scalable web applications using cutting-edge technologies. With a strong interest in full-stack development and AI-powered solutions, I enjoy transforming ideas into impactful digital products that deliver exceptional user experiences.";
+"I'm a Computer Science and Engineering(Data Science) student at RGMCET and an AI Full Stack Web Developer Intern at Brillon AI Technologies. I specialize in building modern, responsive, and scalable web applications using cutting-edge technologies. With a strong interest in full-stack development and AI-powered solutions, I enjoy transforming ideas into impactful digital products that deliver exceptional user experiences.";
 const About = () => {
   const sectionRef = useRef(null);
 
