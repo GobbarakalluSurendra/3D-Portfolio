@@ -14,16 +14,6 @@ A modern, highly interactive, and cinematic personal portfolio built with React,
 
 ## 🛠️ Tech Stack
 
-## ✨ Features
-
-- **Cinematic Hero Section**: Features a full-screen background video with smooth GSAP entrance animations for the navigation and typography.
-- **Scroll-linked Animations**: Uses Framer Motion to create immersive, overlapping, and scaling project cards as the user scrolls down the page.
-- **Responsive Layout**: Fluid typography with CSS `clamp()`, flexible grids, and mobile-friendly navigation.
-- **Modern UI Aesthetics**: Dark theme, glassmorphism elements, neon glowing accents, and custom-styled scrollbars.
-- **Integrated Contact Section**: A clean 4-column interactive contact grid with hover physics linking to Email, WhatsApp, LinkedIn, and GitHub.
-
-## 🛠️ Tech Stack
-
 - **Framework**: [React 18](https://react.dev/) + [Vite](https://vitejs.dev/)
 - **Animations**:
   - [Framer Motion](https://www.framer.com/motion/) (For scroll-triggered stacking cards & fade-ins)
